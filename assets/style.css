@@ -1,5 +1,5 @@
-:root{--brand:#B8690B;--brand2:#F7C873;--brand-dark:#2B1A05;--link:#B8690B;--bg:#ffffff;--fg:#1a1d23;--muted:#5d6572;--line:#e3e6eb;--soft:#f5f6f8;--maxw:1100px;--prose:46rem;color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--link:#F2B24C;--bg:#121417;--fg:#e9ebef;--muted:#a3abb7;--line:#2a2f37;--soft:#1a1e24;color-scheme:dark}}
+:root{--brand:#1E3A8A;--brand2:#A3E635;--brand-dark:#0C1A45;--link:#1E3A8A;--bg:#ffffff;--fg:#1a1d23;--muted:#5d6572;--line:#e3e6eb;--soft:#f5f6f8;--maxw:1100px;--prose:46rem;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--link:#8FAEFF;--bg:#121417;--fg:#e9ebef;--muted:#a3abb7;--line:#2a2f37;--soft:#1a1e24;color-scheme:dark}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.72 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
